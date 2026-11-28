@@ -14,9 +14,15 @@
     "clsx": "^2.1.1",
     "framer-motion": "^11.15.0",
     "lucide-react": "^0.468.0",
+<<<<<<< HEAD
     "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+=======
+    "next": "15.1.11",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+>>>>>>> e1527afe4f67605e9ddc81b1c10f543def1abc64
     "tailwind-merge": "^2.5.5",
     "tailwindcss-animate": "^1.0.7"
   },
