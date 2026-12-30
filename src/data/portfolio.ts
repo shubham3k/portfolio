@@ -5,9 +5,8 @@ export const PROFILE = {
   availability: "Open to AI Engineering roles",
   email: "shubhamkushwaha2536@gmail.com",
   phone: "+91 95198 30503",
-  // TODO: Replace with your exact profile URL
-  github: "https://github.com/shubham3k",
-  linkedin: "https://linkedin.com/in/",
+  github: "https://github.com/shubham3k/",
+  linkedin: "https://www.linkedin.com/in/shubham--kushwaha/",
   headline:
     "I build production AI systems — agentic applications, real-time voice agents, and RAG pipelines.",
   subheadline:
